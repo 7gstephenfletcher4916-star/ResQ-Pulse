@@ -1,0 +1,6 @@
+{
+  "name": "ResQ-Pulse: Natural Disaster & Flood Response Command Center",
+  "description": "Zero-login tactical flood response command center featuring live UAV/satellite vision simulation, geospatial mapping with <=10m georeferencing accuracy, multi-agent AI triage, safe rescue routing, and GeoJSON/CSV exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
